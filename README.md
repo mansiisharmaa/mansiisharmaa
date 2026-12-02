@@ -1,80 +1,99 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hi%2C%20I'm%20Mansi%20%F0%9F%91%8B&fontSize=48&fontAlignY=38&desc=Python%20%C2%B7%20Flutter%20%C2%B7%20Android&descAlignY=58&animation=fadeIn" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:ff00c8,100:00fff9&height=220&section=header&text=MANSI.exe&fontSize=70&fontColor=fcee0a&fontAlignY=42&stroke=00fff9&strokeWidth=2&desc=//%20PYTHON%20%C2%B7%20FLUTTER%20%C2%B7%20ANDROID%20%C2%B7%20NETRUNNER%20IN%20TRAINING&descSize=16&descAlignY=68&animation=twinkling" alt="header" />
 
 <a href="https://mansiisharmaa.github.io/myportfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F7B500&center=true&vCenter=true&width=600&lines=MCA+Graduate+%F0%9F%8E%93;Python+Developer+%F0%9F%90%8D;Flutter+%26+Android+Developer+%F0%9F%93%B1;I+learn+by+building+%E2%9A%A1;Open+to+entry-level+roles+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2800&pause=700&color=00FFF9&center=true&vCenter=true&width=700&lines=%3E+initializing+mansi.sys...;%3E+MCA+GRADUATE+%7C+ACCESS+GRANTED;%3E+PYTHON+DEVELOPER+%F0%9F%90%8D;%3E+FLUTTER+%26+ANDROID+DEVELOPER+%F0%9F%93%B1;%3E+STATUS%3A+OPEN+TO+ENTRY-LEVEL+ROLES+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ffdf36?style=for-the-badge&logo=githubpages&logoColor=black)](https://mansiisharmaa.github.io/myportfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mansi-sharma-android/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mansisharma61703@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=mansiisharmaa&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00FFF9?style=flat-square&logo=githubpages&logoColor=0d0221&labelColor=0d0221)](https://mansiisharmaa.github.io/myportfolio/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-FF00C8?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d0221)](https://www.linkedin.com/in/mansi-sharma-android/)
+[![Email](https://img.shields.io/badge/EMAIL-FCEE0A?style=flat-square&logo=gmail&logoColor=0d0221&labelColor=0d0221)](mailto:mansisharma61703@gmail.com)
+![Views](https://komarev.com/ghpvc/?username=mansiisharmaa&style=flat-square&color=ff00c8&label=NODE+VISITS)
 
 </div>
 
 ---
 
-## ⚡ About Me
+## 🟦 `[ SYS://ABOUT ]`
 
-```python
-class Mansi:
-    def __init__(self):
-        self.education = "MCA, DAV University Jalandhar"
-        self.role      = "Python Developer @ 99 Marketing Services"
-        self.mobile    = ["Flutter", "Dart", "Kotlin", "Java", "Firebase"]
-        self.python    = ["Automation", "FastAPI", "OpenCV", "Outreach & ticketing tools"]
-        self.also      = ["Google Ads", "Meta Ads", "NCC cadet 🎖️"]
-        self.motto     = "Code • Create • Improve"
-        self.status    = "Open to entry-level opportunities 🚀"
-```
+<table>
+  <tr>
+    <td>🎓 <b>EDUCATION</b></td>
+    <td>MCA, DAV University Jalandhar · BCA, KMV College</td>
+  </tr>
+  <tr>
+    <td>💼 <b>CURRENT MISSION</b></td>
+    <td>Python Developer & Digital Marketing Executive at 99 Marketing Services</td>
+  </tr>
+  <tr>
+    <td>📱 <b>MOBILE MODULE</b></td>
+    <td>Flutter, Dart, Kotlin, Java, Firebase</td>
+  </tr>
+  <tr>
+    <td>🐍 <b>PYTHON MODULE</b></td>
+    <td>Automation, FastAPI, OpenCV, outreach and ticketing tools</td>
+  </tr>
+  <tr>
+    <td>📣 <b>SIDE SKILLS</b></td>
+    <td>Google Ads, Meta Ads, NCC cadet 🎖️</td>
+  </tr>
+  <tr>
+    <td>⚡ <b>MOTTO</b></td>
+    <td>Code • Create • Improve</td>
+  </tr>
+  <tr>
+    <td>🟢 <b>STATUS</b></td>
+    <td>ONLINE · Open to entry-level opportunities</td>
+  </tr>
+</table>
 
 ---
 
-## 🛠️ Tech Stack
+## 🟪 `[ SYS://TECH_STACK ]`
 
 <div align="center">
 
-**📱 Mobile**
+**📱 MOBILE**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**🐍 Python & AI**
+**🐍 PYTHON & AI**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 
-**🌐 Web & Tools**
+**🌐 WEB & TOOLS**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
-![Meta](https://img.shields.io/badge/Meta_Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
+![Meta](https://img.shields.io/badge/Meta_Ads-0866FF?style=flat-square&logo=meta&logoColor=white)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🟨 `[ SYS://PROJECTS ]`
 
-### 📱 Mobile Apps
+### 📱 MOBILE PAYLOADS
 
-| Project | What it does | Tech |
+| Project | Function | Tech |
 |---|---|---|
-| 📊 **Adstacks Dashboard** | Office management dashboard: employee tracking, projects, performance charts | Flutter, Dart |
+| 📊 **Adstacks Dashboard** | Office management: employee tracking, projects, performance charts | Flutter, Dart |
 | 🎥 **Video Meeting App** | Meeting-style app with real-time video | Flutter, ZEGOCLOUD |
 | 🏥 **Medical Store Inventory** | Stock management for a medical store | Flutter, SQFlite |
 | 🕯️ **CandleRush** | Native Android app | Kotlin |
@@ -82,56 +101,69 @@ class Mansi:
 | 🍲 **Recipe Manager** | Auth, recipe data and image handling | Java, Firebase |
 | 📚 **Study Scheduler** | Study planning with task lists | Java, XML, Firestore |
 
-### 🐍 Python & AI
+### 🐍 PYTHON & AI PAYLOADS
 
-| Project | What it does | Tech |
+| Project | Function | Tech |
 |---|---|---|
 | 🎫 **Outreach & Ticketing Tools** | Automation utilities and ticketing workflow (built at work) | Python |
 | 👁️ **Human Detection** | Detect humans in images using HOG descriptors | Python, OpenCV |
 | 🤖 **AI Chatbot** | Retrieval-based chatbot | Python, FastAPI |
 
-> 🔗 More on my [portfolio](https://mansiisharmaa.github.io/myportfolio/) and [all repositories](https://github.com/mansiisharmaa?tab=repositories)
+> 🔗 Full archive: [portfolio](https://mansiisharmaa.github.io/myportfolio/) · [all repositories](https://github.com/mansiisharmaa?tab=repositories)
+
+<!--
+### 🧪 SIDE REPOS (enable only if these are yours)
+
+| Repo | Language |
+|---|---|
+| [INDUS](https://github.com/z9mb83/INDUS) | JavaScript |
+| [VINCERA](https://github.com/z9mb83/VINCERA) | Python |
+| [2048](https://github.com/z9mb83/2048) | TypeScript |
+| [unlikeall](https://github.com/z9mb83/unlikeall) | Python |
+| [music-bay](https://github.com/z9mb83/music-bay) | TypeScript |
+| [beat-pro](https://github.com/z9mb83/beat-pro) | JavaScript |
+-->
 
 ---
 
-## 💼 Experience
+## 🟥 `[ SYS://EXPERIENCE_LOG ]`
 
-```text
-2026 ─ Present   🐍 Python Developer & Digital Marketing Executive · 99 Marketing Services
-                   Python outreach tools, ticketing system, Google Ads & Meta Ads
-
-Internship       📱 Flutter / Dart · Coder Root Company
-Internship       🤖 Android / Kotlin · O7 Services
-Internship       🌐 Web Development · Bolt IoT
-```
+| Role | Organization | Focus |
+|---|---|---|
+| 🐍 **Python Developer & Digital Marketing Executive** *(Present)* | 99 Marketing Services | Outreach tools, ticketing system, Google Ads & Meta Ads |
+| 📱 **Flutter / Dart Intern** | Coder Root Company | Flutter app development |
+| 🤖 **Android / Kotlin Intern** | O7 Services | Native Android development |
+| 🌐 **Web Development Intern** | Bolt IoT | Web development |
 
 ---
 
-## 🌱 Learning Journey
+## 🟩 `[ SYS://LEARNING_PROTOCOL ]`
 
 | | |
 |---|---|
-| 🔭 **Currently exploring** | AI/ML fundamentals, FastAPI, state management in Flutter |
-| 🧪 **Practising** | Building small projects and fixing bugs daily |
-| 🎯 **Goal** | Grow as a Python + mobile developer in a product team |
-| 🎓 **Education** | MCA (DAV University) · BCA (KMV College) |
+| 🔭 **SCANNING** | AI/ML fundamentals, FastAPI, state management in Flutter |
+| 🧪 **TRAINING** | Building small projects and fixing bugs daily |
+| 🎯 **TARGET** | Grow as a Python + mobile developer in a product team |
+| 🎓 **BASE CODE** | MCA (DAV University) · BCA (KMV College) |
 
 ---
 
-## 📊 GitHub Stats
+## 📡 `[ SYS://STATS ]`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mansiisharmaa&show_icons=true&theme=radical&hide_border=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansiisharmaa&layout=compact&theme=radical&hide_border=true" alt="languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mansiisharmaa&show_icons=true&theme=synthwave&hide_border=true" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansiisharmaa&layout=compact&theme=synthwave&hide_border=true" alt="languages" />
 
-<img src="https://streak-stats.demolab.com?user=mansiisharmaa&theme=radical&hide_border=true" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=mansiisharmaa&theme=synthwave&hide_border=true" alt="streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mansiisharmaa&bg_color=0d0221&color=00fff9&line=ff00c8&point=fcee0a&area=true&area_color=ff00c8&hide_border=true" alt="activity graph" width="95%" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 `[ SYS://SNAKE.EXE ]`
 
 <div align="center">
 
@@ -145,16 +177,16 @@ Internship       🌐 Web Development · Bolt IoT
 
 ---
 
-## 📫 Let's Connect
+## 📫 `[ SYS://CONTACT ]`
 
 <div align="center">
 
-Have an opportunity or a project idea? I'd love to hear from you.
+**Have an opportunity or a project idea? Open a channel.**
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-ffdf36?style=for-the-badge)](https://mansiisharmaa.github.io/myportfolio/)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mansi-sharma-android/)
-[![Email](https://img.shields.io/badge/✉️_Email-D14836?style=for-the-badge)](mailto:mansisharma61703@gmail.com)
+[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-00FFF9?style=flat-square&labelColor=0d0221)](https://mansiisharmaa.github.io/myportfolio/)
+[![LinkedIn](https://img.shields.io/badge/💼_LINKEDIN-FF00C8?style=flat-square&labelColor=0d0221)](https://www.linkedin.com/in/mansi-sharma-android/)
+[![Email](https://img.shields.io/badge/✉️_EMAIL-FCEE0A?style=flat-square&labelColor=0d0221)](mailto:mansisharma61703@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00fff9,50:ff00c8,100:0d0221&height=100&section=footer&text=//%20END%20OF%20TRANSMISSION&fontSize=22&fontColor=ffffff&fontAlignY=65" alt="footer" />
 
 </div>
