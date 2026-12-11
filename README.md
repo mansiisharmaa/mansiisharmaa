@@ -12,6 +12,7 @@ I build mobile apps with Flutter, Firebase, and SQLite, and native Android apps 
 | --- | --- |
 | [DealConnect](https://github.com/mansiisharmaa/dealconnect_moblieapp) | Firebase sign-in, admin approval, and live Firestore updates for a Flutter app with buyer, seller, and admin roles. |
 | [Medical Store Inventory](https://github.com/mansiisharmaa/Medical-Store-App) | Offline medicine, supplier, and billing records with Flutter and SQFlite. |
-| [Developer portfolio](https://github.com/mansiisharmaa/myportfolio) | A GitHub Pages site with project summaries, experience, a downloadable CV, and a JavaScript memory game. |
+| [Developer portfolio](https://github.com/mansiisharmaa/myportfolio) | A GitHub Pages site with app screenshots, selected projects, experience, and a downloadable CV. |
 
 MCA, DAV University · BCA, KMV College
+
