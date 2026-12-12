@@ -12,9 +12,10 @@ I build mobile apps with Flutter, Firebase, and SQLite, and native Android apps 
 | --- | --- |
 | [DealConnect](https://github.com/mansiisharmaa/dealconnect_moblieapp) | Firebase sign-in, admin approval, and live Firestore updates for a Flutter app with buyer, seller, and admin roles. |
 | [Medical Store Inventory](https://github.com/mansiisharmaa/Medical-Store-App) | Offline medicine, supplier, and billing records with Flutter and SQFlite. |
-| Support Ticketing System | Built a Python tool to log internal support requests and track their status at 99 Marketing Services. [View demo with fictional data](https://mansiisharmaa.github.io/myportfolio/#ticketing). |
+| Support Ticketing System | Built a Python tool to log internal support requests and track their status at 99 Marketing Services. [Interactive demo with fictional data](https://mansiisharmaa.github.io/myportfolio/#ticketing-demo) · [Public demo source](https://github.com/mansiisharmaa/python-ticketing-demo) |
 | [Developer portfolio](https://github.com/mansiisharmaa/myportfolio) | A GitHub Pages site with app screenshots, selected projects, experience, and a downloadable CV. |
 
 MCA, DAV University · BCA, KMV College
+
 
 
