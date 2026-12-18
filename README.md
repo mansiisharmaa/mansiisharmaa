@@ -99,7 +99,8 @@
 |---|---|---|
 | 📊 **Adstacks Dashboard** | Office management: employee tracking, projects, performance charts | Flutter, Dart |
 | 🎥 **Video Meeting App** | Meeting-style app with real-time video | Flutter, ZEGOCLOUD |
-| 🏥 **Medical Store Inventory** | Stock management for a medical store | Flutter, SQFlite |
+| 🏥 **[Medical Store Inventory](https://github.com/mansiisharmaa/Medical-Store-App)** | Offline stock management for a medical store | Flutter, SQFlite |
+| 💊 **[MediStore web app](https://github.com/mansiisharmaa/medical-store-webapp)** | Pharmacy inventory, billing, suppliers and purchases in the browser, with 200 sample medicines · [Live demo](https://mansiisharmaa.github.io/medical-store-webapp/) | Flutter Web, Dart |
 | 🕯️ **CandleRush** | Native Android app | Kotlin |
 | 🤝 **[DealConnect](https://github.com/mansiisharmaa/dealconnect-showcase)** | Rental listings app with customer, dealer and admin roles and an approval queue · [Live demo](https://mansiisharmaa.github.io/dealconnect-demo/) | Flutter, Firebase, Firestore |
 | 🍲 **Recipe Manager** | Auth, recipe data and image handling | Java, Firebase |
