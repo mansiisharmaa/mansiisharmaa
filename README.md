@@ -93,6 +93,10 @@
 >
 > [▶️ Live demo](https://mansiisharmaa.github.io/dealconnect-demo/) · [📸 Showcase and screenshots](https://github.com/mansiisharmaa/dealconnect-showcase) · [🔑 Demo sign-ins](https://github.com/mansiisharmaa/dealconnect-demo#sign-in)
 
+> 🏥 **Featured: Medical Store Inventory** — a Flutter and Firebase pharmacy app for stock, billing, suppliers and purchases. The Android app and the web app run from one codebase and share one live database, and only signed-in staff can change data.
+>
+> [▶️ Live demo](https://mansiisharmaa.github.io/medical-store-webapp/) · [📱 Android APK](https://github.com/mansiisharmaa/Medical-Store-App/releases/latest) · [💻 Code and screenshots](https://github.com/mansiisharmaa/Medical-Store-App) · [🔑 Demo sign-in](https://github.com/mansiisharmaa/medical-store-webapp#sign-in)
+
 ### 📱 Mobile Apps
 
 | Project | What it does | Tech |
