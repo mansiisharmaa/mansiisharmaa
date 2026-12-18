@@ -89,6 +89,10 @@
 
 ## 🟨 Projects
 
+> 🚀 **Featured: DealConnect** — a Flutter and Firebase app where dealers list rental properties, admins approve them, and customers search, filter and save them. Roles are enforced with Firestore security rules.
+>
+> [▶️ Live demo](https://mansiisharmaa.github.io/dealconnect-demo/) · [📸 Showcase and screenshots](https://github.com/mansiisharmaa/dealconnect-showcase) · [🔑 Demo sign-ins](https://github.com/mansiisharmaa/dealconnect-demo#sign-in)
+
 ### 📱 Mobile Apps
 
 | Project | What it does | Tech |
@@ -97,7 +101,7 @@
 | 🎥 **Video Meeting App** | Meeting-style app with real-time video | Flutter, ZEGOCLOUD |
 | 🏥 **Medical Store Inventory** | Stock management for a medical store | Flutter, SQFlite |
 | 🕯️ **CandleRush** | Native Android app | Kotlin |
-| 🤝 **DealConnect** | Deals app backed by cloud database | Firebase, Firestore |
+| 🤝 **[DealConnect](https://github.com/mansiisharmaa/dealconnect-showcase)** | Rental listings app with customer, dealer and admin roles and an approval queue · [Live demo](https://mansiisharmaa.github.io/dealconnect-demo/) | Flutter, Firebase, Firestore |
 | 🍲 **Recipe Manager** | Auth, recipe data and image handling | Java, Firebase |
 | 📚 **Study Scheduler** | Study planning with task lists | Java, XML, Firestore |
 
