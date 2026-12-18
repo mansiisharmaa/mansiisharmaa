@@ -144,8 +144,6 @@
 
 <img src="https://streak-stats.demolab.com?user=mansiisharmaa&theme=synthwave&hide_border=true" alt="streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mansiisharmaa&bg_color=0d0221&color=00fff9&line=ff00c8&point=fcee0a&area=true&area_color=ff00c8&hide_border=true" alt="activity graph" width="95%" />
-
 </div>
 
 ---
